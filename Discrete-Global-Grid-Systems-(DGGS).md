@@ -1,0 +1,1 @@
+Discrete Global Grid Systems (DGGS) is a form of Earth reference that represents the Earth as a tessellation of nested cells.
